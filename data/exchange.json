@@ -1,0 +1,383 @@
+{
+  "initial_count": 13,
+  "operations": {
+    "stop-for-patch": [
+      "box",
+      "boot",
+      "patch"
+    ],
+    "safe-rollback": [
+      "box",
+      "boot",
+      "patch"
+    ],
+    "handover-call-route": [
+      "zone",
+      "box",
+      "boot"
+    ]
+  },
+  "events": [
+    {
+      "id": "bell-001",
+      "stream": "policy",
+      "at": "2026-12-02T07:30:00Z",
+      "body": {
+        "rev": 1,
+        "coverage_floor": 1,
+        "planning_end": "12:00"
+      }
+    },
+    {
+      "id": "bell-002",
+      "stream": "boxes",
+      "at": "2026-12-02T07:30:00Z",
+      "body": {
+        "box": "box-11",
+        "board": "H1",
+        "boot": "11a",
+        "version": "3.2",
+        "power": "normal-a",
+        "zones": [
+          "east",
+          "south"
+        ]
+      }
+    },
+    {
+      "id": "bell-003",
+      "stream": "boxes",
+      "at": "2026-12-02T07:30:00Z",
+      "body": {
+        "box": "box-12",
+        "board": "H1",
+        "boot": "12f",
+        "version": "3.2",
+        "power": "normal-b",
+        "zones": [
+          "east"
+        ]
+      }
+    },
+    {
+      "id": "bell-004",
+      "stream": "boxes",
+      "at": "2026-12-02T07:30:00Z",
+      "body": {
+        "box": "box-13",
+        "board": "H1",
+        "boot": "13c",
+        "version": "3.2",
+        "power": "normal-b",
+        "zones": [
+          "south"
+        ]
+      }
+    },
+    {
+      "id": "bell-005",
+      "stream": "boxes",
+      "at": "2026-12-02T07:30:00Z",
+      "body": {
+        "box": "box-14",
+        "board": "H2",
+        "boot": "14a",
+        "version": "4.5",
+        "power": "reserve-c",
+        "zones": [
+          "east",
+          "south"
+        ]
+      }
+    },
+    {
+      "id": "bell-006",
+      "stream": "calls",
+      "at": "2026-12-02T07:40:00Z",
+      "body": {
+        "box": "box-11",
+        "boot": "11a",
+        "zones": [
+          "east",
+          "south"
+        ],
+        "valid_until": "10:50"
+      }
+    },
+    {
+      "id": "bell-007",
+      "stream": "calls",
+      "at": "2026-12-02T07:40:00Z",
+      "body": {
+        "box": "box-12",
+        "boot": "12f",
+        "zones": [
+          "east"
+        ],
+        "valid_until": "11:30"
+      }
+    },
+    {
+      "id": "bell-008",
+      "stream": "calls",
+      "at": "2026-12-02T07:42:00Z",
+      "body": {
+        "box": "box-13",
+        "boot": "13c",
+        "zones": [
+          "south"
+        ],
+        "valid_until": "11:30"
+      }
+    },
+    {
+      "id": "bell-009",
+      "stream": "calls",
+      "at": "2026-12-02T07:43:00Z",
+      "body": {
+        "box": "box-14",
+        "boot": "14a",
+        "zones": [],
+        "valid_until": "11:30"
+      }
+    },
+    {
+      "id": "bell-010",
+      "stream": "maintenance",
+      "at": "2026-12-02T07:45:00Z",
+      "body": {
+        "power": "normal-b",
+        "window": [
+          "08:30",
+          "09:05"
+        ],
+        "rev": 1
+      }
+    },
+    {
+      "id": "bell-011",
+      "stream": "patches",
+      "at": "2026-12-02T07:45:00Z",
+      "body": {
+        "patch": "P-44",
+        "board": "H1",
+        "previous": "3.2",
+        "target": "3.3",
+        "stop_min": 18,
+        "rollback_min": 14,
+        "new_measurement": "boot-33",
+        "rollback_measurement": "boot-32",
+        "deadline": "10:10",
+        "windows": [
+          [
+            "08:00",
+            "09:10"
+          ],
+          [
+            "09:15",
+            "10:10"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bell-012",
+      "stream": "patches",
+      "at": "2026-12-02T07:46:00Z",
+      "body": {
+        "patch": "P-45",
+        "board": "H2",
+        "previous": "4.5",
+        "target": "4.6",
+        "stop_min": 23,
+        "rollback_min": 19,
+        "new_measurement": "boot-46",
+        "rollback_measurement": "boot-45",
+        "deadline": "11:45",
+        "windows": [
+          [
+            "09:10",
+            "11:45"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bell-013",
+      "stream": "tickets",
+      "at": "2026-12-02T07:50:00Z",
+      "body": {
+        "ticket": "M-1",
+        "patches": [
+          "P-44",
+          "P-45"
+        ],
+        "boxes": [
+          "box-11",
+          "box-12",
+          "box-13",
+          "box-14"
+        ]
+      }
+    },
+    {
+      "id": "bell-014",
+      "stream": "calls",
+      "at": "2026-12-02T08:16:00Z",
+      "body": {
+        "box": "box-14",
+        "boot": "14a",
+        "zones": [
+          "south"
+        ],
+        "valid_until": "11:30"
+      }
+    },
+    {
+      "id": "bell-015",
+      "stream": "maintenance",
+      "at": "2026-12-02T08:20:00Z",
+      "body": {
+        "power": "normal-b",
+        "window": [
+          "08:23",
+          "09:15"
+        ],
+        "rev": 2
+      }
+    },
+    {
+      "id": "bell-016",
+      "stream": "operations",
+      "at": "2026-12-02T08:17:00Z",
+      "body": {
+        "id": "shift-101",
+        "operation": "stop-for-patch",
+        "box": "box-11",
+        "boot": "11a",
+        "patch": "P-44",
+        "state": "offline"
+      }
+    },
+    {
+      "id": "bell-017",
+      "stream": "boxes",
+      "at": "2026-12-02T08:43:00Z",
+      "body": {
+        "box": "box-11",
+        "board": "H1",
+        "boot": "11b",
+        "version": "3.3",
+        "power": "normal-a",
+        "zones": [
+          "east",
+          "south"
+        ]
+      }
+    },
+    {
+      "id": "bell-018",
+      "stream": "measurements",
+      "at": "2026-12-02T08:43:00Z",
+      "body": {
+        "box": "box-11",
+        "boot": "11b",
+        "value": "unrecognized-33"
+      }
+    },
+    {
+      "id": "bell-019",
+      "stream": "calls",
+      "at": "2026-12-02T08:15:00Z",
+      "body": {
+        "box": "box-11",
+        "boot": "11a",
+        "zones": [
+          "east",
+          "south"
+        ],
+        "valid_until": "11:30"
+      }
+    },
+    {
+      "id": "bell-020",
+      "stream": "calls",
+      "at": "2026-12-02T08:49:00Z",
+      "body": {
+        "box": "box-14",
+        "boot": "14a",
+        "zones": [
+          "east",
+          "south"
+        ],
+        "valid_until": "11:30"
+      }
+    },
+    {
+      "id": "bell-021",
+      "stream": "operations",
+      "at": "2026-12-02T09:11:00Z",
+      "body": {
+        "id": "shift-102",
+        "operation": "safe-rollback",
+        "box": "box-11",
+        "boot": "11c",
+        "patch": "P-44",
+        "state": "online"
+      }
+    },
+    {
+      "id": "bell-022",
+      "stream": "boxes",
+      "at": "2026-12-02T09:11:00Z",
+      "body": {
+        "box": "box-11",
+        "board": "H1",
+        "boot": "11c",
+        "version": "3.2",
+        "power": "normal-a",
+        "zones": [
+          "east",
+          "south"
+        ]
+      }
+    },
+    {
+      "id": "bell-023",
+      "stream": "measurements",
+      "at": "2026-12-02T09:11:00Z",
+      "body": {
+        "box": "box-11",
+        "boot": "11c",
+        "value": "boot-32"
+      }
+    },
+    {
+      "id": "bell-024",
+      "stream": "calls",
+      "at": "2026-12-02T09:13:00Z",
+      "body": {
+        "box": "box-11",
+        "boot": "11c",
+        "zones": [
+          "east"
+        ],
+        "valid_until": "10:50"
+      }
+    },
+    {
+      "id": "bell-025",
+      "stream": "calls",
+      "at": "2026-12-02T09:16:00Z",
+      "body": {
+        "box": "box-11",
+        "boot": "11c",
+        "zones": [
+          "east",
+          "south"
+        ],
+        "valid_until": "10:50"
+      }
+    }
+  ]
+}
